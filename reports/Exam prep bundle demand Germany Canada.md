@@ -2,6 +2,77 @@
 
 The best first niche for a self-published €133+ "complete prep bundle" is **TMSnat, the German medical-school admission test that replaces the TMS from 2027**. It is the only exam in either country with all four of the things the user needs: a large, self-funded pool of candidates (**about 43,000 TMS registrations in 2026**), proof that buyers pay **€199.90 for a book-plus-e-learning set on Amazon.de**, a format reset in 2027 that makes everyone's material new, and subject-matter experts who are easy to hire (medical students who scored at the top of the test). Behind it, in order, come four German niches: Heilpraktiker / HP Psychotherapie, Steuerberater exam self-study, the Jägerprüfung (hunting licence) and the Kenntnisprüfung for foreign doctors. Two Canadian niches follow: the PEBC pharmacist Qualifying Exam and the NDEB dental equivalency exams. **Amazon.ca should not be the launch market.** The only CA$213+ print prep sets that sell there are global brands such as Kaplan and Princeton Review MCAT sets. Self-published Canadian licensing books at CA$240–330 have 0–5 ratings, and Canadian professionals buy online question banks and courses, not print. On economics, **an own-ISBN set printed by a printer the user hires and sold through Seller Central / FBA (Fulfilment by Amazon) at about €229 earns roughly €136–141 (≈ $154–160) per sale before advertising.** KDP volumes at €199.90 earn only about €86–94. Hitting the "~$150 earned per sale" goal therefore means the FBA route, plus compliance with German fixed book prices, the VAT split and packaging registration. The realistic timing is to miss the first TMSnat sitting (May 2027) and launch the full set by June 2027 for the **6/7 November 2027** sitting and the May 2028 cohort. A cheap mock-test book should go out in spring 2027 to test demand and collect reviews.
 
+## Update, 11 December 2026: open points checked
+
+The open points from the first version were checked against primary sources where they could be reached: the law texts, KDP's own help pages, the official TMS site and free asin402 rank lookups. Five findings change or firm up the picture.
+
+**1. Demand for the TMSnat set holds; the Heilpraktiker package is slow.** A second sales-rank snapshot (asin402 free lookup, 11 Dec 2026) puts the MedGurus TMSnat Komplettpaket at **#12,821** in Bücher, against #12,972 the day before. A rank that holds steady ten days after release means copies keep selling. The other packages, on the same day:
+
+| Product (Amazon.de) | Price | Sales rank | Ratings |
+|---|---|---|---|
+| MedGurus TMSnat Komplettpaket 2027 | €199.90 | 12,821 | — |
+| MedGurus TMSnat Kompendium 2027 | €159.90 | 15,685 | — |
+| Thieme I care LernPaket (nursing) | €180 | 26,397 | 63 |
+| Thieme Endspurt Vorklinik Paket | €250 | 78,338 | 11 |
+| Haug Heilpraktiker-Kolleg Lernpaket | €299 | 123,096 | 23 |
+
+The Heilpraktiker package, which ranks second in the shortlist above, sells far more slowly than the TMSnat sets. It stays a second-choice niche, with lower expected volume. These are single-day snapshots, not sales history.
+
+**2. TMSnat facts are now official, and they strengthen the case.** The official TMS site ([tms-info.org](https://www.tms-info.org/)) confirms:
+- **26,067 registrations** for the November 2026 TMS. Normal November sittings drew 14,000–15,000.
+- **First TMSnat planned for 8/9 May 2027**, with registration expected from February 2027.
+- It runs every spring and autumn, costs €100 and takes about five hours.
+- **It can be repeated any number of times**, so the same candidate may buy prep more than once.
+- **Both TMS and HAM-Nat end in 2027**, so TMSnat takes the candidates of both tests.
+
+The planned structure ([official PDF, as of 26 June 2026](https://www.tms-info.org/wp-content/uploads/geplante-TMSnat-Aufgaben.pdf)) has eight multiple-choice sections, 176 questions and 298 minutes:
+
+| Section | Questions | Minutes |
+|---|---|---|
+| Naturwissenschaftliche Kenntnisse (science knowledge) | 40 | 60 |
+| Medizinisch-naturwissenschaftliches Grundverständnis | 20 | 50 |
+| Quantitative und formale Probleme | 20 | 50 |
+| Fakten lernen, learning phase | 20 | 6 |
+| Textverständnis (text comprehension) | 20 | 50 |
+| Fakten lernen, recall phase | 20 | 7 |
+| Diagramme und Tabellen | 20 | 50 |
+| Arithmetisches Problemlösen | 16 | 25 |
+
+Several old TMS sections no longer appear. These include the picture-based sections (Muster zuordnen, Schlauchfiguren, Figuren lernen) and the concentration test. Much existing TMS material is therefore partly out of date, and the science section (40 questions) is new for TMS candidates. That is exactly the content a new author team can write.
+
+**3. KDP pays royalties on the price before VAT, which makes $150 per sale reachable on Amazon.de.** KDP's help pages say the list price you set excludes VAT, Amazon adds VAT on top, and royalties are calculated on the VAT-exclusive price ([KDP: EU taxes and print list prices](https://kdp.amazon.com/en_US/help/topic/GPQL5W3J6WNRCZTV); [KDP paperback royalty](https://kdp.amazon.com/en_US/help/topic/G201834330)). The €250 maximum is therefore a pre-VAT price. Print costs are confirmed at **€0.75 + €0.012 per page** for 110–828 black-ink pages ([KDP printing cost](https://kdp.amazon.com/en_US/help/topic/G201834340)). The corrected figures:
+
+| KDP route (Amazon.de) | Customer pays | You keep per sale |
+|---|---|---|
+| One 600-page volume at the €250 list maximum | €267.50 (7% VAT) | €142.05 ≈ **$160** |
+| One 828-page volume at €250 | €267.50 | €139.31 ≈ **$157** |
+| Three ~667-page volumes, €199.90 in total | €199.90 | €85.83 ≈ $97 |
+
+A **single KDP volume priced at the €250 maximum does clear $150 per sale.** The catch is that buyers would pay €267.50 for one book, while the market leader sells 12 books for €199.90. It works only if the book is clearly the best single resource, and it carries no unique online access. The own-printed set at about €229 remains the stronger product.
+
+KDP's page also warns that **books with digital or print bonus content may be taxed at the standard VAT rate**, 19% in Germany. A KDP book that promises online access could therefore show the customer €297.50 instead of €267.50. Your royalty doesn't change, but the price looks worse. This supports the plan to sell the online question bank separately on your own site.
+
+**4. Amazon's own price law and fee points are confirmed.**
+- **Fixed book prices.** The law text confirms that whoever publishes a book for sale in Germany must set one binding price including VAT (§5(1) BuchPrG). Publishers may set **series prices** (§5(4) Nr. 1), so a set price is allowed. "Combined objects" are price-bound when a book is the main item (§2(1) Nr. 4) ([§2](https://www.gesetze-im-internet.de/buchprg/__2.html); [§5](https://www.gesetze-im-internet.de/buchprg/__5.html)).
+  - The Börsenverein adds that the binding price can be raised or lowered later, with notice, and that the VLB catalogue is the legal reference for it ([Börsenverein](https://www.boersenverein.de/beratung-service/recht/buchpreisbindung/)).
+  - KDP lists Germany as a fixed-price country and tells authors to notify the designated authorities of their price ([KDP](https://kdp.amazon.com/en_US/help/topic/G201834330)).
+- **VAT.** The 7% rate also covers electronic publications that substitute books ([§12(2) Nr. 14 UStG](https://www.gesetze-im-internet.de/ustg_1980/__12.html)). An interactive question bank or simulator is most likely 19%; a tax adviser should confirm.
+- **Amazon fees.**
+  - Amazon.de books: **15% referral plus a €1.01 closing fee** ([sell.amazon.de](https://sell.amazon.de/preisgestaltung); [wisepim, Oct 2026](https://wisepim.com/de/reports/marketplace-fees-europe)).
+  - Amazon.ca media: **15% referral** ([sell.amazon.ca](https://sell.amazon.ca/pricing)) **plus a CA$1.80 closing fee**. The closing fee is reported in a seller forum and matches the US schedule ([forum](https://sellercentral.amazon.ca/seller-forums/discussions/t/e9c5ea80-2c4f-4cc5-baf0-0ed6a14e7630)).
+  - Seller Central help pages need a login and could not be read directly.
+- **Bundle policy.** Several trade reports confirm that from **11 January 2027** Amazon opens bundles in the Books category. It also requires most single-ASIN bundles to be packaged by the brand or manufacturer, with a 30-day grace period ([ppc.land](https://ppc.land/amazon-puts-a-30-day-fuse-on-seller-built-bundles-from-january-11/); [cahoot](https://www.cahoot.ai/amazon-bundling-policy/)). As the publisher of your own set with its own ISBN, you are the brand, so the own-set route fits the new rule.
+
+**5. Printing costs are still an estimate.** No printer quote could be generated, because the online calculators depend on hosts outside this session. Published German guides for **500 copies** quote:
+- about **€3–7 per copy for a 300-page black-and-white softcover** ([jugendjournalistenpreis.de price table 2026](https://jugendjournalistenpreis.de/buchdruck-kosten-tabelle-auflagenhoehe-bindung-papierstaerken-im-preisvergleich-2026/))
+- Polish offset printers somewhat lower ([MCP](https://mcpdruk.com/en/poradniki/wydrukuj-wlasna-ksiazke))
+
+A three-volume, ~1,800-page set would therefore cost roughly **€18–36 to print**, plus a slipcase, so the €30 assumption above is plausible. At €229 that gives roughly €136–154 (≈ $154–174) per sale. Two or three printers still have to be asked for quotes with the exact specification before committing money.
+
+**Canada, corrected.**
+- **KDP:** at the CA$350 maximum, a 600-page volume keeps **CA$199 ≈ $140**, so $150 per sale stays out of reach.
+- **Own set at CA$329:** after the 15% referral, the CA$1.80 closing fee, about CA$8 FBA (estimated) and about CA$40 printing (estimated), it would keep about **CA$230 ≈ $162**. Demand at that price is unproven on Amazon.ca.
+
 ## Print bundles sell where school-leavers face admission tests
 
 The earlier Amazon crawl established that self-published books at $150+ almost never sell. On Amazon.ca, **116 of 127 "Independently published" books priced CA$200–1,500 had zero ratings**. The exceptions are branded learning bundles. The pattern inside those exceptions matters more than the list itself. On both marketplaces, the high-priced print sets that sell are aimed at **admission tests taken by young candidates who pay out of their own pocket**: the MedGurus TMSnat Komplettpaket 2027 (12 books + e-learning, €199.90), which reached **Bestseller-Rang #12,972 in Bücher about nine days after its 1 December 2026 release** ([Amazon.de listing, internal crawl](https://www.amazon.de/dp/3944902858)), and on Amazon.ca the Kaplan MCAT Complete 7-Book set at **CA$289 with 266 ratings and BSR #4,922** ([Amazon.ca, internal crawl](https://www.amazon.ca/dp/B0FWZY1182)) and the Princeton Review MCAT box set at **CA$219.99 with 855 ratings** ([Amazon.ca, internal crawl](https://www.amazon.ca/dp/0525567836)). The other €130–210 German successes are publisher packages for captive training markets: Thieme's I care LernPaket at €168 with 63 ratings ([Amazon.de](https://www.amazon.de/dp/3132452300)), Endspurt Vorklinik at €210 ([Amazon.de](https://www.amazon.de/dp/3132459232)) and the retten Notfallsanitäter Lernpaket at €131 ([Amazon.de](https://www.amazon.de/dp/3132421251)).
@@ -58,13 +129,14 @@ Several large pools fail on price ceiling, captive prep or policy risk:
 - **Ontario bar exams.** Ontario may replace them with a course, and BC has already dropped bar exams ([LSBC](https://www.lawsociety.bc.ca/licensing/upcoming-changes-to-bar-admission-program/)).
 - **Red Seal and CELPIP.** Print tops out at about CA$40.
 
-## A €229 own-ISBN set clears $150 per sale; KDP does not
+## A €229 own-ISBN set clears $150 per sale; KDP only with one €250 volume
 
 Three routes exist on Amazon.de. They differ sharply in what the user keeps per sale. The figures below use the research team's cost inputs and the earlier exchange rate of 1 EUR = 1.13 USD:
 
 | Route (Amazon.de) | Gross price | Kept per sale before ads | In USD |
 |---|---|---|---|
-| KDP, 3 separate ~667-page volumes, no online access | €199.90 (3 × €66.63) | €85.84–93.69 | $97–106 |
+| KDP, 3 separate ~667-page volumes, no online access | €199.90 (3 × €66.63) | €85.84 (royalty basis confirmed VAT-exclusive) | $97 |
+| KDP, one 600-page volume at the €250 pre-VAT maximum | €267.50 | €142.05 | $160 |
 | BoD/tredition-type distributor (assumed ~50% trade discount) | €199.90 | €51–63 | $58–71 |
 | Own ISBN, own print run, FBA, one set listing with code card | €199.90 | €113.0–118.6 | $128–134 |
 | Same, priced higher | €229 | €135.8–141.5 | $153–160 |
@@ -112,23 +184,23 @@ The data points below are unverified and should be checked before money is commi
 
 | Data point | Status |
 |---|---|
-| MedGurus BSR #12,972 | One snapshot from the internal crawl; no rank history; rank-to-units conversion not sourced |
-| November 2026 TMS figure (26,067 vs "about 25,000") | Third-party vs official wording; resitters double-count |
-| TMSnat dates, subtests and paper vs digital format | Provisional per prep sites |
+| MedGurus BSR #12,972 | **Two snapshots now** (#12,972 on 10 Dec, #12,821 on 11 Dec 2026); still no multi-month history; rank-to-units conversion not sourced |
+| November 2026 TMS figure | **Confirmed: 26,067 registrations** (tms-info.org); about 25,000 got a test seat; resitters double-count |
+| TMSnat dates, subtests and paper vs digital format | **Official plan:** 8/9 May 2027, 8 sections, 176 questions (tms-info.org, as of 26 Jun 2026). Still labelled "planned"; paper vs digital not stated |
 | Heilpraktiker ">70% failure" and candidate volume | Vendor claim; no national statistic exists |
-| Haug Lernpaket availability and Amazon presence | Shop-Apotheke price only; DocMorris shows it unavailable |
+| Haug Lernpaket availability and Amazon presence | **Checked:** on Amazon.de at €299, BSR 123,096, 23 ratings (11 Dec 2026), a slow seller |
 | Jäger volume (21,104 vs 18,141) | Two DJV-derived sources conflict |
 | Kenntnisprüfung ~3,140/year | No reference year given |
 | PEBC international pass rate 35.6%; NDEB fees; MCCQE IMG split | Third-party compilers |
-| KDP royalty basis (VAT-exclusive vs inclusive) | Brackets €85.84–93.69 |
-| Amazon.de fees and bundling-policy text | From search snippets of Amazon PDFs |
-| Own print cost €30/set; BoD trade discount ~50% | Assumptions; no printer quotes |
-| Amazon.ca book fees and FBA tiers | Not researched |
-| §5(4) BuchPrG series-price rule; legal status of an access-code insert | Unsourced; lawyer needed |
-| Amazon bundle-policy change from January 2027 | Single third-party blog |
+| KDP royalty basis (VAT-exclusive vs inclusive) | **Confirmed VAT-exclusive** (KDP help); the €250 cap is pre-VAT; books with bonus digital content may be charged 19% VAT |
+| Amazon.de fees and bundling-policy text | Fees **15% + €1.01 confirmed** by several sources; Seller Central text needs a login; 11 Jan 2027 bundle change reported by several trade outlets |
+| Own print cost €30/set; BoD trade discount ~50% | Still estimates: guides give €3–7 per 300-page copy at 500 copies; get real quotes |
+| Amazon.ca book fees and FBA tiers | Referral 15% (sell.amazon.ca) and CA$1.80 closing fee (forum) found; FBA tier for a heavy set not verified |
+| §5(4) BuchPrG series-price rule; legal status of an access-code insert | **Series prices confirmed in the law text**; the access-code insert and VAT split still need a lawyer and tax adviser |
+| Amazon bundle-policy change from January 2027 | Several trade reports (ppc.land, cahoot); official policy page not readable without login |
 
 ## Conclusion
 
 Price is not the constraint in this market. Stakes and the buyer's purchasing channel are. Professionals facing €1,000+ exam fees will happily pay €229, but they pay course providers and question-bank subscriptions, not Amazon. The one buyer group that reliably hands €200 to Amazon for a print set is the school-leaver facing an admission test, in Germany (TMS/TMSnat) as in Canada (the MCAT). That is why the decision comes down to timing rather than to choosing a niche. TMSnat's 2027 reset is the rare moment when a newcomer's material is no less "proven" than the incumbent's, and it closes once the first editions written after the real exam collect reviews through 2028.
 
-For the user's $150-per-sale goal, the decisive design choice is the route, not the content. Only an own-ISBN, own-printed set sold through FBA at about €229 reliably keeps $150. That turns the project from "writing a book" into running a small publishing business with stock, VAT and packaging registration, and a team of hired experts. The cheap spring-2027 mock-test book is the inexpensive way to find out whether that business is worth building before printing a single €229 set.
+For the user's $150-per-sale goal, the decisive design choice is the route, not the content. An own-ISBN, own-printed set sold through FBA at about €229 is the strongest way to keep $150. A single KDP volume at the €250 pre-VAT maximum also keeps about $157–160, but it asks buyers to pay €267.50 for one book. That turns the project from "writing a book" into running a small publishing business with stock, VAT and packaging registration, and a team of hired experts. The cheap spring-2027 mock-test book is the inexpensive way to find out whether that business is worth building before printing a single €229 set.
